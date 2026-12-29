@@ -33,7 +33,7 @@ github_org:
 # raise it here once the libraries move to a new release.
 python_max_version:
   type: str
-  default: "3.14"
+  default: "3.15"
   when: false
 
 python_min_version:
